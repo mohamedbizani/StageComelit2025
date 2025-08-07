@@ -1,0 +1,45 @@
+.notification-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1000;
+  background-color: white;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  max-height: 200px;
+  overflow-y: auto;
+  min-width: 300px;
+  display: block; /* Assurez-vous que la liste est visible */
+}
+
+.notification-item {
+  padding: 8px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.notification-item:hover {
+  background-color: #f8f9fa;
+}
+
+#notification-button {
+  padding: 8px;
+  background-color: #f8f9fa;
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+#notification-button:hover {
+  background-color: #e9ecef;
+}
+
+.noti-dot {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  background-color: red;
+  border-radius: 50%;
+}

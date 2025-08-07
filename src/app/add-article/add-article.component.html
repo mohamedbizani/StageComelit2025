@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>{{ translateService.translate('Add Article') }} | Nazox - Admin & Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Themesdesign" name="author" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body data-sidebar="dark">
+    <div id="layout-wrapper">
+        <app-header></app-header>
+        <app-sidebar></app-sidebar>
+
+        <div class="main-content">
+            <div class="page-content">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                                <h4 class="mb-sm-0">{{ translateService.translate('Add Article') }}</h4>
+                                <div class="page-title-right">
+                                    <ol class="breadcrumb m-0">
+                                        <li class="breadcrumb-item"><a href="#">{{ translateService.translate('Dashboard') }}</a></li>
+                                        <li class="breadcrumb-item active">{{ translateService.translate('Add Article') }}</li>
+                                    </ol>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <div id="addproduct-nav-pills-wizard" class="twitter-bs-wizard">
+                                        <div class="tab-content twitter-bs-wizard-tab-content">
+                                            <div class="tab-pane active" id="basic-info">
+                                                <form [formGroup]="addArticleForm" (ngSubmit)="onSubmit()">
+                                                    <div class="auth-form-group-custom mb-4">
+                                                        <label for="nom" class="form-label">{{ translateService.translate('Name') }}</label>
+                                                        <input formControlName="nom" type="text" class="form-control" id="nom" placeholder="{{ translateService.translate('Enter your name') }}">
+                                                        <div *ngIf="addArticleForm.get('nom')?.touched && addArticleForm.get('nom')?.invalid" class="text-danger">
+                                                            <small *ngIf="addArticleForm.get('nom')?.errors?.['required']">{{ translateService.translate('Name is required') }}</small>
+                                                        </div>
+                                                    </div>
+
+                                                    
+
+                                                    <div class="auth-form-group-custom mb-4">
+                                                        <label for="type" class="form-label">{{ translateService.translate('Type') }}</label>
+                                                        <input formControlName="type" type="text" class="form-control" id="type" placeholder="{{ translateService.translate('Enter your type') }}" readonly>
+                                                        <div *ngIf="addArticleForm.get('type')?.touched && addArticleForm.get('type')?.invalid" class="text-danger">
+                                                            <small *ngIf="addArticleForm.get('type')?.errors?.['required']">{{ translateService.translate('Type is required') }}</small>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="auth-form-group-custom mb-4">
+                                                        <label for="dimension" class="form-label">{{ translateService.translate('Dimension') }}</label>
+                                                        <input formControlName="dimension" type="text" class="form-control" id="dimension" placeholder="{{ translateService.translate('Enter your Dimension') }}" readonly>
+                                                        <div *ngIf="addArticleForm.get('dimension')?.touched && addArticleForm.get('dimension')?.invalid" class="text-danger">
+                                                            <small *ngIf="addArticleForm.get('dimension')?.errors?.['required']">{{ translateService.translate('Dimension is required') }}</small>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="auth-form-group-custom mb-4">
+                                                        <label for="familleArticleId" class="form-label">{{ translateService.translate('Famille Article') }}</label>
+                                                        <input formControlName="familleArticleId" type="text" class="form-control" id="familleArticleId" placeholder="{{ translateService.translate('Enter your family Id') }}" readonly>
+                                                        <div *ngIf="addArticleForm.get('familleArticleId')?.touched && addArticleForm.get('familleArticleId')?.invalid" class="text-danger">
+                                                            <small *ngIf="addArticleForm.get('familleArticleId')?.errors?.['required']">{{ translateService.translate('Family Id is required') }}</small>
+                                                        </div>
+                                                    </div>
+
+                                                    <div *ngIf="errorMessage" class="alert alert-danger">{{ errorMessage }}</div>
+                                                    <div *ngIf="successMessage" class="alert alert-success">{{ successMessage }}</div>
+
+                                                    <div class="text-center mt-4">
+                                                        <button type="submit" class="btn btn-primary me-2 waves-effect waves-light" [disabled]="addArticleForm.invalid">{{ translateService.translate('Save') }}</button>
+                                                        <button type="button" class="btn btn-light waves-effect" (click)="router.navigate(['/listarticles'])">{{ translateService.translate('Cancel') }}</button>
+                                                    </div>
+                                                </form>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <app-footer></app-footer>
+        </div>
+
+        <div class="right-bar">
+            <div data-simplebar class="h-100">
+                <div class="rightbar-title d-flex align-items-center px-3 py-4">
+                    <h5 class="m-0 me-2">{{ translateService.translate('Settings') }}</h5>
+                    <a href="javascript:void(0);" class="right-bar-toggle ms-auto">
+                        <i class="mdi mdi-close noti-icon"></i>
+                    </a>
+                </div>
+                <hr class="mt-0" />
+                <h6 class="text-center mb-0">Choose Layouts</h6>
+                <div class="p-4">
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-1.jpg" class="img-fluid img-thumbnail" alt="layout-1">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="light-mode-switch" checked>
+                        <label class="form-check-label" for="light-mode-switch">{{ translateService.translate('Light Mode') }}</label>
+                    </div>
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-2.jpg" class="img-fluid img-thumbnail" alt="layout-2">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="dark-mode-switch" data-bsStyle="assets/css/bootstrap-dark.min.css" data-appStyle="assets/css/app-dark.min.html">
+                        <label class="form-check-label" for="dark-mode-switch">{{ translateService.translate('Dark Mode') }}</label>
+                    </div>
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-3.jpg" class="img-fluid img-thumbnail" alt="layout-3">
+                    </div>
+                    <div class="form-check form-switch mb-5">
+                        <input class="form-check-input theme-choice" type="checkbox" id="rtl-mode-switch" data-appStyle="assets/css/app-rtl.min.css">
+                        <label class="form-check-label" for="rtl-mode-switch">{{ translateService.translate('RTL Mode') }}</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rightbar-overlay"></div>
+    </div>
+</body>
+</html>

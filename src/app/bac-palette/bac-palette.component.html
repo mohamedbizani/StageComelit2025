@@ -1,0 +1,94 @@
+<div class="container">
+    <div class="section">
+        <div class="section-title">
+            <input type="checkbox" name="select_bac" (change)="onSelectChange('Bac', $event)">
+            Bac
+        </div>
+        <img src="../assets/images/bac.png" alt="Bac">
+        <div class="options">
+            <div class="destination">
+                <strong>Name :</strong>
+                <input type="text" name="nom_bac" (change)="onNomChange('Bac', $event)">
+            </div>
+            <div>Type :</div>
+            <div class="type-row">
+                <label><input type="checkbox" name="type_bac" value="Bois" (change)="onTypeChange('Bac', $event)"> Bois</label>
+                <label><input type="checkbox" name="type_bac" value="Plastique" (change)="onTypeChange('Bac', $event)"> Plastique</label>
+            </div>
+            <div class="dimensions">
+                Dimension :
+                <label><input type="checkbox" name="dim_bac" value="100x400" (change)="onDimensionChange('Bac', $event)"> 100x400</label>
+                <label><input type="checkbox" name="dim_bac" value="120x140" (change)="onDimensionChange('Bac', $event)"> 120x140</label>
+                <label><input type="checkbox" name="dim_bac" value="220x280" (change)="onDimensionChange('Bac', $event)"> 220x280</label>
+            </div><br>
+            <div class="quantity">
+                <strong>Date :</strong>
+                <input type="date" name="date_bac" (change)="onDateChange('Bac', $event)">
+            </div><br>
+            <div class="quantity">
+                <strong>Quantity :</strong>
+                <input type="number" name="quantity_bac" min="0" (change)="onQuantityChange('Bac', $event)">
+            </div><br>
+            <div class="destination">
+                <strong>Destination :</strong>
+                <input type="text" name="destination_bac" (change)="onDestinationChange('Bac', $event)">
+            </div><br>
+            <div class="fournisseurid">
+                <strong>Fournisseur :</strong>
+                <select name="fournisseur_bac" (change)="onFournisseurChange('Bac', $event)">
+                    <option value="">Sélectionnez un fournisseur</option>
+                    <option *ngFor="let fournisseur of fournisseurs" [value]="fournisseur.id">
+                        {{ fournisseur.nom }} <!-- Ajustez 'nom' selon le nom de la propriété dans Fournisseur -->
+                    </option>
+                </select>
+            </div><br>
+            <button (click)="saveMovement()">Save</button>
+        </div>
+    </div>
+    <div class="section right">
+        <div class="section-title">
+            <input type="checkbox" name="select_palette" (change)="onSelectChange('Palette', $event)">
+            Palette
+        </div>
+        <img src="../assets/images/palette.jpg" alt="Palette">
+        <div class="options">
+            <div class="destination">
+                <strong>Name :</strong>
+                <input type="text" name="nom_palette" (change)="onNomChange('Palette', $event)">
+            </div>
+            <div>Type :</div>
+            <div class="type-row">
+                <label><input type="checkbox" name="type_palette" value="Bois" (change)="onTypeChange('Palette', $event)"> Bois</label>
+                <label><input type="checkbox" name="type_palette" value="Plastique" (change)="onTypeChange('Palette', $event)"> Plastique</label>
+            </div>
+            <div class="dimensions">
+                Dimension :
+                <label><input type="checkbox" name="dim_palette" value="200x300" (change)="onDimensionChange('Palette', $event)"> 120x100</label>
+                <label><input type="checkbox" name="dim_palette" value="1400x300" (change)="onDimensionChange('Palette', $event)"> 120x80</label>
+                <label><input type="checkbox" name="dim_palette" value="240x410" (change)="onDimensionChange('Palette', $event)"> 240x410</label>
+            </div><br>
+            <div class="quantity">
+                <strong>Date :</strong>
+                <input type="date" name="date_palette" (change)="onDateChange('Palette', $event)">
+            </div><br>
+            <div class="quantity">
+                <strong>Quantity :</strong>
+                <input type="number" name="quantity_palette" min="0" (change)="onQuantityChange('Palette', $event)">
+            </div><br>
+            <div class="destination">
+                <strong>Destination :</strong>
+                <input type="text" name="destination_palette" (change)="onDestinationChange('Palette', $event)">
+            </div><br>
+            <div class="fournisseurid">
+                <strong>Fournisseur :</strong>
+                <select name="fournisseur_palette" (change)="onFournisseurChange('Palette', $event)">
+                    <option value="">Sélectionnez un fournisseur</option>
+                    <option *ngFor="let fournisseur of fournisseurs" [value]="fournisseur.id">
+                        {{ fournisseur.nom }} <!-- Ajustez 'nom' selon le nom de la propriété dans Fournisseur -->
+                    </option>
+                </select>
+            </div><br>
+            <button (click)="saveMovement()">Save</button>
+        </div>
+    </div>
+</div>

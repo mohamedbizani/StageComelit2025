@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>{{ translateService.translate('Register') }} | Skote - Admin & Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Themesbrand" name="author" />
+  
+</head>
+
+<body>
+    <!-- Icône pour le choix de langue -->
+    <div class="text-end p-2">
+        <div class="dropdown">
+            <button class="btn btn-link text-dark dropdown-toggle" type="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="material-icons">language</i>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+                <li><a class="dropdown-item" (click)="changeLanguage('en')">English</a></li>
+                <li><a class="dropdown-item" (click)="changeLanguage('fr')">Français</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="account-pages my-5 pt-sm-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6 col-xl-5">
+                    <div class="card overflow-hidden">
+                        <div class="bg-primary bg-soft">
+                            <div class="row">
+                                <div class="col-7">
+                                    <div class="text-primary p-4">
+                                        <h5 class="text-primary">{{ translateService.translate('Free Register') }}</h5>
+                                        <p>{{ translateService.translate('Get your free account now.') }}</p>
+                                    </div>
+                                </div>
+                                <div class="col-5 align-self-end">
+                                    <img src="assets/images2/profile-img.png" alt="" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body pt-0"> 
+                            <div>
+                                <a href="index.html">
+                                    <div class="avatar-md profile-user-wid mb-4">
+                                        <span class="avatar-title rounded-circle bg-light">
+                                            <img src="assets/images2/logo.svg" alt="" class="rounded-circle" height="34">
+                                        </span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="p-2">
+                                <form class="needs-validation" novalidate [formGroup]="registerForm" (ngSubmit)="register()">
+                                    <div class="auth-form-group-custom mb-4">
+                                        <i class="ri-mail-line auti-custom-input-icon"></i>
+                                        <label for="email" class="form-label">{{ translateService.translate('Email') }}</label>
+                                        <input formControlName="email" type="email" class="form-control" id="email" placeholder="{{ translateService.translate('Enter email') }}">
+                                        <div *ngIf="email?.touched && email?.invalid" class="text-danger">
+                                            <small *ngIf="email?.errors?.['required']">{{ translateService.translate('Email is required') }}</small>
+                                            <small *ngIf="email?.errors?.['email']">{{ translateService.translate('Invalid email format') }}</small>
+                                        </div>
+                                    </div>
+                                    <div class="auth-form-group-custom mb-4">
+                                        <i class="ri-user-2-line auti-custom-input-icon"></i>
+                                        <label for="username" class="form-label">{{ translateService.translate('Username') }}</label>
+                                        <input formControlName="username" type="text" class="form-control" id="username" placeholder="{{ translateService.translate('Enter username') }}">
+                                        <div *ngIf="username?.touched && username?.invalid" class="text-danger">
+                                            <small *ngIf="username?.errors?.['required']">{{ translateService.translate('Username is required') }}</small>
+                                        </div>
+                                    </div>
+                                    <div class="auth-form-group-custom mb-4">
+                                        <i class="ri-lock-2-line auti-custom-input-icon"></i>
+                                        <label for="password" class="form-label">{{ translateService.translate('Password') }}</label>
+                                        <input formControlName="password" type="password" class="form-control" id="password" placeholder="{{ translateService.translate('Enter password') }}">
+                                        <div *ngIf="password?.touched && password?.invalid" class="text-danger">
+                                            <small *ngIf="password?.errors?.['required']">{{ translateService.translate('Password is required') }}</small>
+                                        </div>
+                                    </div>
+                                    <div class="auth-form-group-custom mb-4">
+                                        <label for="roleId" class="form-label">{{ translateService.translate('Role') }}</label>
+                                        <select formControlName="roleId" class="form-control" id="roleId">
+                                            <option value="">{{ translateService.translate('Select a role') }}</option>
+                                            <option *ngFor="let role of roles" [value]="role.id">{{ role.rolename }}</option>
+                                        </select>
+                                        <div *ngIf="roleId?.touched && roleId?.invalid" class="text-danger">
+                                            <small *ngIf="roleId?.errors?.['required']">{{ translateService.translate('Role is required') }}</small>
+                                        </div>
+                                    </div>
+                                    <div class="mt-4 d-grid">
+                                        <button class="btn btn-primary waves-effect waves-light" type="submit" [disabled]="registerForm.invalid">{{ translateService.translate('Register') }}</button>
+                                        <span [innerHtml]="message"></span>
+                                    </div>
+                                    <div class="mt-5 text-center">
+                                        <p>{{ translateService.translate('Already have an account?') }} <a routerLink="/login" class="fw-medium text-primary">{{ translateService.translate('Login') }}</a></p>
+                                    </div>
+                                    <div class="mt-4 text-center">
+                                        <h5 class="font-size-14 mb-3">{{ translateService.translate('Sign up using') }}</h5>
+                                        <ul class="list-inline">
+                                            <li class="list-inline-item">
+                                                <a href="javascript:void(0)" class="social-list-item bg-primary text-white border-primary">
+                                                    <i class="mdi mdi-facebook"></i>
+                                                </a>
+                                            </li>
+                                            <li class="list-inline-item">
+                                                <a href="javascript:void(0)" class="social-list-item bg-info text-white border-info">
+                                                    <i class="mdi mdi-twitter"></i>
+                                                </a>
+                                            </li>
+                                            <li class="list-inline-item">
+                                                <a href="javascript:void(0)" class="social-list-item bg-danger text-white border-danger">
+                                                    <i class="mdi mdi-google"></i>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </body>
+<!-- Mirrored from themesbrand.com/skote/layouts/auth-register.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 06 Jul 2023 09:44:36 GMT -->
+</html>

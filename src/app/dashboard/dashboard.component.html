@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>{{ translateService.translate('Dashboard') }} | Nazox - Admin & Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Themesdesign" name="author" />
+    
+    <!-- Script Google Maps -->
+    
+</head>
+
+<body data-sidebar="dark">
+    <div id="layout-wrapper">
+        <app-header></app-header>
+        <app-sidebar></app-sidebar>
+
+        <div class="main-content">
+            <div class="page-content">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                                <h4 class="mb-sm-0">{{ translateService.translate('Dashboard') }}</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-xl-8">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <p class="text-truncate font-size-14 mb-2">{{ translateService.translate('Number of Users') }}</p>
+                                                    <h4 class="mb-0">{{ userCount }}</h4>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-group-line font-size-24"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <p class="text-truncate font-size-14 mb-2">{{ translateService.translate('Number of Articles') }}</p>
+                                                    <h4 class="mb-0">{{ articleCount }}</h4>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-shopping-bag-line font-size-24"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="card">
+                                        <div class="card-body">
+                                            <div class="d-flex">
+                                                <div class="flex-1 overflow-hidden">
+                                                    <p class="text-truncate font-size-14 mb-2">{{ translateService.translate('Number of Mouvements') }}</p>
+                                                    <h4 class="mb-0">{{ movementCount }}</h4>
+                                                </div>
+                                                <div class="text-primary ms-auto">
+                                                    <i class="ri-arrow-left-right-line font-size-24"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title mb-4">{{ translateService.translate('Mouvements Calendar') }}</h4>
+                                    <div class="calendar-container" style="height: 300px; min-height: 300px; overflow-y: auto;">
+                                        <full-calendar #calendar [options]="calendarOptions"></full-calendar>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title mb-4">{{ translateService.translate('Monthly Movement Progress & Balance') }}</h4>
+                                    <div class="chart-container">
+                                        <canvas id="movement-progress-chart" style="height: 250px; width: 100%;"></canvas>
+                                    </div>
+                                    <div class="mt-4">
+                                        <h3 class="mb-3 text-primary fw-bold"><strong>{{ translateService.translate('Mouvement Balance Overview') }} :</strong></h3>
+                                        <div class="list-group">
+                                            <div class="list-group-item bg-light border-start border-success border-3">
+                                                <div class="d-flex justify-content-between align-items-center animate__animated animate__fadeIn">
+                                                    <span class="text-success fw-bold">{{ translateService.translate('Expeditions') }}</span>
+                                                    <span class="fs-4">{{ expeditionCount || 'N/A' }}</span>
+                                                </div>
+                                            </div>
+                                            <div class="list-group-item bg-light border-start border-info border-3 mt-2">
+                                                <div class="d-flex justify-content-between align-items-center animate__animated animate__fadeIn" style="animation-delay: 0.2s">
+                                                    <span class="text-info fw-bold">{{ translateService.translate('Receptions') }}</span>
+                                                    <span class="fs-4">{{ receptionCount || 'N/A' }}</span>
+                                                </div>
+                                            </div>
+                                            <div class="list-group-item bg-light border-start border-warning border-3 mt-2">
+                                                <div class="d-flex justify-content-between align-items-center animate__animated animate__fadeIn" style="animation-delay: 0.4s">
+                                                    <span class="text-warning fw-bold">{{ translateService.translate('Résultat') }}</span>
+                                                    <span class="fs-4">{{ balanceResult || 'N/A' }}</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Nouvelle section pour la carte -->
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title mb-4">{{ translateService.translate('Movement Tracking Map') }}</h4>
+                                    <div #movementMap style="height: 400px;"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-4">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title mb-4">{{ translateService.translate('Statistics By Type Of Articles') }}</h4>
+                                    <div class="chart-container">
+                                        <canvas id="donut-chart" style="height: 250px; width: 100%;"></canvas>
+                                    </div>
+                                    <div class="row mt-3">
+                                        <div class="col-4">
+                                            <div class="text-center">
+                                                <p class="mb-1"><i class="mdi mdi-circle text-primary font-size-12 me-1"></i>Plastique</p>
+                                                <h5>{{ plasticPercentage }} %</h5>
+                                            </div>
+                                        </div>
+                                        <div class="col-4">
+                                            <div class="text-center">
+                                                <p class="mb-1"><i class="mdi mdi-circle text-success font-size-12 me-1"></i>Bois</p>
+                                                <h5>{{ woodPercentage }} %</h5>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title mb-4">{{ translateService.translate('Monthly Usage (Bac & Palette)') }}</h4>
+                                    <div class="chart-container">
+                                        <canvas id="family-usage-chart" style="height: 250px; width: 100%;"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card mt-4">
+                                <div class="card-body">
+                                    <h4 class="card-title mb-4">{{ translateService.translate('Mouvements Ranking by Quantity') }}</h4>
+                                    <div class="chart-container">
+                                        <canvas id="movement-ranking-chart" style="height: 250px; width: 100%;"></canvas>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-bar">
+            <div data-simplebar class="h-100">
+                <div class="rightbar-title d-flex align-items-center px-3 py-4">
+                    <h5 class="m-0 me-2">{{ translateService.translate('Settings') }}</h5>
+                    <a href="javascript:void(0);" class="right-bar-toggle ms-auto">
+                        <i class="mdi mdi-close noti-icon"></i>
+                    </a>
+                </div>
+                <hr class="mt-0" />
+                <h6 class="text-center mb-0">Choose Layouts</h6>
+                <div class="p-4">
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-1.jpg" class="img-fluid img-thumbnail" alt="layout-1">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="light-mode-switch" checked>
+                        <label class="form-check-label" for="light-mode-switch">{{ translateService.translate('Light Mode') }}</label>
+                    </div>
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-2.jpg" class="img-fluid img-thumbnail" alt="layout-2">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="dark-mode-switch" data-bsStyle="assets/css/bootstrap-dark.min.css" data-appStyle="assets/css/app-dark.min.html">
+                        <label class="form-check-label" for="dark-mode-switch">{{ translateService.translate('Dark Mode') }}</label>
+                    </div>
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-3.jpg" class="img-fluid img-thumbnail" alt="layout-3">
+                    </div>
+                    <div class="form-check form-switch mb-5">
+                        <input class="form-check-input theme-choice" type="checkbox" id="rtl-mode-switch" data-appStyle="assets/css/app-rtl.min.css">
+                        <label class="form-check-label" for="rtl-mode-switch">{{ translateService.translate('RTL Mode') }}</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rightbar-overlay"></div>
+
+        <div class="modal fade" id="movementDetailsModal" tabindex="-1" aria-labelledby="movementDetailsModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h4 class="modal-title" id="movementDetailsModalLabel">{{ translateService.translate('Mouvement Details') }}</h4>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <p><strong>{{ translateService.translate('Date') }}:</strong> {{ selectedMovement?.date | date:'medium' }}</p>
+                        <p><strong>{{ translateService.translate('Quantity') }}:</strong> {{ selectedMovement?.quantite }}</p>
+                        <p><strong>{{ translateService.translate('Type') }}:</strong> {{ selectedMovement?.type }}</p>
+                        <p><strong>{{ translateService.translate('Destination') }}:</strong> {{ selectedMovement?.destination }}</p>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">{{ translateService.translate('Close') }}</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

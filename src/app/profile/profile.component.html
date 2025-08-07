@@ -1,0 +1,43 @@
+<div class="container mt-5">
+  <div class="card">
+    <div class="card-header bg-primary text-white d-flex justify-content-center align-items-center">
+      <h4>{{ translateService.translate('User Profile') }}</h4>
+    </div>
+    <div class="card-body text-center">
+      <!-- Icône pour le choix de langue -->
+      
+
+      <!-- Section pour l'image de profil -->
+      <div class="mb-4 position-relative">
+        <img [src]="profileImageUrl || 'assets/images/default-avatar.png'" alt="{{ translateService.translate('Profile Image') }}"
+             class="rounded-circle" style="width: 150px; height: 150px; object-fit: cover; cursor: pointer;"
+             (click)="triggerImageUpload()">
+        <label for="imageUpload" class="position-absolute" style="bottom: 10px; right: 10px; cursor: pointer; z-index: 1;">
+          <i class="bi bi-camera-fill text-primary" style="font-size: 1.5rem;"></i>
+          <input type="file" id="imageUpload" (change)="onImageUpload($event)" accept="image/*" style="display: none;">
+        </label>
+        <small class="text-muted">{{ translateService.translate('Click the image or camera icon to upload a new profile picture') }}</small>
+      </div>
+
+      <!-- Informations de l'utilisateur -->
+      <div class="mb-3 text-start">
+        <strong>{{ translateService.translate('Username') }}:</strong>
+        <span>{{ username || translateService.translate('Not available') }}</span>
+      </div>
+      <div class="mb-3 text-start">
+        <strong>{{ translateService.translate('Email') }}:</strong>
+        <span>{{ email || translateService.translate('Not available') }}</span>
+      </div>
+      <div class="mb-3 text-start">
+        <strong>{{ translateService.translate('Role') }}:</strong>
+        <span>{{ role || translateService.translate('Not available') }}</span>
+      </div>
+      <div class="mb-3 text-start">
+        <strong>{{ translateService.translate('Password') }}:</strong>
+        <span>{{ translateService.translate('******** (Hidden for security)') }}</span>
+      </div>
+      <button class="btn btn-danger" (click)="logout()">{{ translateService.translate('Log Out') }}</button>
+      <button class="btn btn-danger" (click)="gotolist()">{{ translateService.translate('Ok') }}</button>
+    </div>
+  </div>
+</div>

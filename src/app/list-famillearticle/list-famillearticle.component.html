@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>{{ translateService.translate('Data Tables') }} | Nazox - Admin & Dashboard Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
+    <meta content="Themesdesign" name="author" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body data-sidebar="dark">
+    <div id="layout-wrapper">
+        <app-header></app-header>
+        <app-sidebar></app-sidebar>
+
+        <div class="main-content">
+            <div class="page-content">
+                <div class="container-fluid">
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="page-title-box d-sm-flex align-items-center justify-content-between">
+                                <h4 class="mb-sm-0">{{ translateService.translate('Data Tables') }}</h4>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <h4 class="card-title mb-4">{{ translateService.translate('List of Famille Articles') }}</h4>
+                                    <button class="btn btn-sm btn-primary" (click)="router.navigate(['/addfamillearticle'])">{{ translateService.translate('Add') }}</button><br><br>
+                                    <div *ngIf="errorMessage" class="alert alert-danger">{{ errorMessage }}</div>
+                                    <table id="datatable-buttons" class="table table-bordered dt-responsive nowrap" style="border-collapse: collapse; border-spacing: 0; width: 100%;">
+                                        <thead>
+                                            <tr>
+                                                <th>{{ translateService.translate('Id') }}</th>
+                                                <th>{{ translateService.translate('Name') }}</th>
+                                                <th>{{ translateService.translate('Action') }}</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr *ngFor="let famillearticle of getPagedFamilleArticles()">
+                                                <td>{{ famillearticle.id }}</td>
+                                                <td>{{ famillearticle.nom }}</td>
+                                                <td>
+                                                    <button class="btn btn-sm btn-primary" (click)="editFamilleArticle(famillearticle.id)">{{ translateService.translate('Edit') }}</button>
+                                                    <button class="btn btn-sm btn-danger" (click)="deleteFamilleArticle(famillearticle.id)" style="margin-left: 5px;">{{ translateService.translate('Delete') }}</button>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                    <!-- Contrôles de pagination -->
+                                    <div class="d-flex justify-content-center mt-3">
+                                        <nav aria-label="Page navigation">
+                                            <ul class="pagination">
+                                                <li class="page-item" [class.disabled]="currentPage === 1">
+                                                    <a class="page-link" href="javascript:void(0);" (click)="prevPage()">{{ translateService.translate('Previous') }}</a>
+                                                </li>
+                                                <li *ngFor="let page of getPageNumbers()" class="page-item" [class.active]="page === currentPage">
+                                                    <a class="page-link" href="javascript:void(0);" (click)="goToPage(page)">{{ page }}</a>
+                                                </li>
+                                                <li class="page-item" [class.disabled]="currentPage === totalPages">
+                                                    <a class="page-link" href="javascript:void(0);" (click)="nextPage()">{{ translateService.translate('Next') }}</a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <app-footer></app-footer>
+        </div>
+
+        <div class="right-bar">
+            <div data-simplebar class="h-100">
+                <div class="rightbar-title d-flex align-items-center px-3 py-4">
+                    <h5 class="m-0 me-2">{{ translateService.translate('Settings') }}</h5>
+                    <a href="javascript:void(0);" class="right-bar-toggle ms-auto">
+                        <i class="mdi mdi-close noti-icon"></i>
+                    </a>
+                </div>
+                <hr class="mt-0" />
+                <h6 class="text-center mb-0">Choose Layouts</h6>
+                <div class="p-4">
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-1.jpg" class="img-fluid img-thumbnail" alt="layout-1">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="light-mode-switch" checked>
+                        <label class="form-check-label" for="light-mode-switch">{{ translateService.translate('Light Mode') }}</label>
+                    </div>
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-2.jpg" class="img-fluid img-thumbnail" alt="layout-2">
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input theme-choice" type="checkbox" id="dark-mode-switch" data-bsStyle="assets/css/bootstrap-dark.min.css" data-appStyle="assets/css/app-dark.min.html">
+                        <label class="form-check-label" for="dark-mode-switch">{{ translateService.translate('Dark Mode') }}</label>
+                    </div>
+                    <div class="mb-2">
+                        <img src="assets/images/layouts/layout-3.jpg" class="img-fluid img-thumbnail" alt="layout-3">
+                    </div>
+                    <div class="form-check form-switch mb-5">
+                        <input class="form-check-input theme-choice" type="checkbox" id="rtl-mode-switch" data-appStyle="assets/css/app-rtl.min.css">
+                        <label class="form-check-label" for="rtl-mode-switch">{{ translateService.translate('RTL Mode') }}</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="rightbar-overlay"></div>
+    </div>
+</body>
+</html>

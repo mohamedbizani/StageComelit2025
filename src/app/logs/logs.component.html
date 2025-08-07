@@ -1,0 +1,64 @@
+<div class="container mt-5">
+  <!-- Most Repeated Action Bar -->
+  <div *ngIf="!isLoading && logs.length > 0" class="alert alert-info mb-4 text-center" role="alert">
+    <strong>Most Repeated Action:</strong> {{ mostRepeatedAction || 'N/A' }}
+    <span *ngIf="mostRepeatedAction" class="badge bg-secondary ms-2">{{ actionCount }} time(s)</span>
+  </div>
+
+  <!-- Title -->
+  <h2 class="text-center mb-4 text-primary" style="font-family: 'Arial', sans-serif; font-weight: bold;">
+    List Of Logs
+  </h2>
+
+  <!-- Loading Spinner -->
+  <div *ngIf="isLoading" class="text-center">
+    <div class="spinner-border text-primary" role="status">
+      <span class="visually-hidden">Loading...</span>
+    </div>
+    <p class="mt-2 text-muted">Fetching logs, please wait...</p>
+  </div>
+
+  <!-- No Logs Message -->
+  <div *ngIf="!isLoading && logs.length === 0" class="text-center">
+    <p class="text-secondary fw-semibold">No logs available at the moment.</p>
+    <button class="btn btn-outline-primary mt-3" (click)="refreshLogs()">Refresh Logs</button>
+  </div>
+
+  <!-- Logs Table -->
+  <div *ngIf="!isLoading && logs.length > 0" class="card shadow-sm">
+    <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+      <h5 class="mb-0">Log Entries ({{ logs.length }})</h5>
+      <button class="btn btn-light btn-sm" (click)="refreshLogs()">Refresh</button>
+    </div>
+    <div class="card-body p-0">
+      <table class="table table-striped table-hover mb-0">
+        <thead class="table-primary">
+          <tr>
+            <th>ID</th>
+            <th>Action Type</th>
+            <th>Date</th>
+            <th>User ID</th>
+            <!--<th>User</th>-->
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let log of logs" class="align-middle">
+            <td>{{ log.id }}</td>
+            <td>{{ log.actionType }}</td>
+            <td>{{ log.actionDate | date:'medium' }}</td>
+            <td>{{ getLoggedInUserId() || log.userId || 'N/A' }}</td> <!-- Prioritize logged-in userId -->
+            <!--<td>{{ getLoggedInUserId() ? 'Authenticated' : 'Anonymous' }}</td>--> <!-- Indicate authentication status -->
+            <td>
+              <button class="btn btn-outline-danger btn-sm me-2" (click)="deleteLog(log.id)">Delete</button>
+              <button class="btn btn-outline-info btn-sm" (click)="viewDetails(log)">Details</button>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="card-footer text-muted text-end">
+      Last updated: {{ lastUpdated | date:'medium' }}
+    </div>
+  </div>
+</div>

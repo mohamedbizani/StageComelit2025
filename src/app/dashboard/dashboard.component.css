@@ -1,0 +1,37 @@
+#donut-chart {
+  height: 200px;
+  width: 100%;
+}
+.chart-container {
+  position: relative;
+  height: 250px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+/* dashboard.component.css */
+.main-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* Hauteur minimale de la vue */
+}
+
+.page-content {
+    flex: 1 0 auto; /* Contenu s'étend pour pousser le footer en bas */
+}
+
+app-footer {
+    flex-shrink: 0; /* Empêche le footer de se réduire */
+    width: 100%; /* Largeur totale */
+    background-color: #f8f9fa; /* Exemple de couleur, ajustez selon votre design */
+    padding: 10px 0; /* Espacement interne */
+}
+
+.calendar-container {
+    height: 500px; /* Hauteur fixe pour le calendrier */
+    min-height: 300px; /* Hauteur minimale */
+    overflow-y: auto; /* Défilement si nécessaire */
+}
+
+
+
+

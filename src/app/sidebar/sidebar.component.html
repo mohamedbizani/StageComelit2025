@@ -1,0 +1,74 @@
+<div class="vertical-menu">
+    <div data-simplebar class="h-100">
+    <div id="sidebar-menu">
+      <div class="text-center py-3">
+        <img src="../assets/images/comelit2.png" alt="Logo" class="img-fluid" style="max-width: 200px;">
+      </div>
+      <ul class="metismenu list-unstyled" id="side-menu">
+        <li class="menu-title text-center fw-bold fs-3">{{ translateService.translate('Menu') }}</li>
+
+        <!-- Affiché uniquement pour Admin -->
+        <li *ngIf="isAdmin()">
+          <a routerLink="/listusers" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('List Users') }}</span>
+          </a>
+        </li>
+
+        <!-- Affiché pour tous les rôles -->
+        <li *ngIf="isAdmin()">
+          <a routerLink="/dashboard" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('Dashboard') }}</span>
+          </a>
+        </li>
+
+        <!-- Affiché pour Fournisseur et User Comelit -->
+        <li *ngIf="isFournisseurOrUserComelit() || isAdmin()">
+          <a routerLink="/listarticles" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('List Articles') }}</span>
+          </a>
+        </li>
+
+        <li *ngIf="isFournisseurOrUserComelit() || isAdmin()">
+          <a routerLink="/listfamillearticles" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('List of Family Articles') }}</span>
+          </a>
+        </li>
+
+        <!-- Affiché uniquement pour Admin -->
+        <li *ngIf="isAdmin()">
+          <a routerLink="/listfournisseurs" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('List of Suppliers') }}</span>
+          </a>
+        </li>
+
+        <li *ngIf="isAdmin()">
+          <a routerLink="/listfamillefournisseurs" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('List of Supplier Families') }}</span>
+          </a>
+        </li>
+
+        <!-- Affiché pour Fournisseur et User Comelit -->
+        <li *ngIf="isFournisseurOrUserComelit() || isAdmin()">
+          <a routerLink="/listmouvements" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('List Movements') }}</span>
+          </a>
+        </li>
+
+
+        <li *ngIf="isAdmin()">
+          <a routerLink="/logs" class="waves-effect">
+            <i class="ri-dashboard-line"></i>
+            <span>{{ translateService.translate('Logs') }}</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
