@@ -1,0 +1,15 @@
+C:\Users\user\TestStage.Application\bin\Debug\net9.0\TestStage.Application.deps.json
+C:\Users\user\TestStage.Application\bin\Debug\net9.0\TestStage.Application.dll
+C:\Users\user\TestStage.Application\bin\Debug\net9.0\TestStage.Application.pdb
+C:\Users\user\TestStage.Application\bin\Debug\net9.0\Data.dll
+C:\Users\user\TestStage.Application\bin\Debug\net9.0\Data.pdb
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStage.Application.csproj.AssemblyReference.cache
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStage.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStage.Application.AssemblyInfoInputs.cache
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStage.Application.AssemblyInfo.cs
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStage.Application.csproj.CoreCompileInputs.cache
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStag.E6E1F356.Up2Date
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStage.Application.dll
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\refint\TestStage.Application.dll
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\TestStage.Application.pdb
+C:\Users\user\TestStage.Application\obj\Debug\net9.0\ref\TestStage.Application.dll

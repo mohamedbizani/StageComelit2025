@@ -1,0 +1,1501 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\TestStage\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\roleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\addfournisseurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\rolecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\addroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\addmouvementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\roledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\articledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\articlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\articleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\articlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\iarticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\mouvementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\fournisseurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\fournisseurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\fournisseurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updatefournisseurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\fournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\article.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\fournisseurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\fournisseurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\ifournisseurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updatearticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updatefamillefournisseurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\famillearticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\famillearticlecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\famillefournisseurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\famillefournisseurcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\famillefournisseur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\addfamillefournisseurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\famillefournisseurdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\famillefournisseurservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\famillearticleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\famillefournisseurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\famillearticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\ifamillefournisseurrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\ifamillearticlerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\imouvementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\addfamillearticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\famillearticle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updatefamillearticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\famillearticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\databasecontext\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\addarticledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\mouvementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\mouvementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\mouvementcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\mouvement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\adduserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB1A2BFA-8141-4AA8-BFB8-D77C5C05731E}|..\\TestStage.Application\\TestStage.Application.csproj|c:\\users\\user\\teststage.application\\mouvementservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updatemouvementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\updatecustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\addcustomerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\dtos\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\audit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\databasecontext\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\dbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624155747_m22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624153834_m22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|c:\\users\\user\\teststage\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5029B00-7EAD-47FF-AFFD-9787FC4BC813}|TestStage.csproj|solutionrelative:test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624152811_m22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\item.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Data\\Migrations\\20250624133210_m22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Data\\Migrations\\20250624132854_m22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Data\\Migrations\\20250624125950_m22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Data\\Migrations\\20250624120105_m21.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Data\\Migrations\\20250624120002_m20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Data\\Migrations\\20250624115910_m20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\designtimedbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624114303_m20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5B05A011-C011-4F3A-9627-BAF2F6A63DC1}|..\\Data\\Data.csproj|c:\\users\\user\\data\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624114102_m199.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624113223_m18.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624111506_m17.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624105529_m15.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\migrations\\20250624222016_m23.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{38AE34E8-E02A-4328-98CA-9C89C3A8B18B}|..\\TestStage.Infrastructure\\TestStage.Infrastructure.csproj|c:\\users\\user\\teststage.infrastructure\\migrations\\20250624220544_m22.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{f2bd8fb8-fc94-3dae-a733-fd993c73cc87}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateRoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateRoleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateRoleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateRoleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:32:16.307Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddRoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddRoleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddRoleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddRoleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:31:45.969Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoleController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\RoleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RoleController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\RoleController.cs",
+              "RelativeToolTip": "Controllers\\RoleController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwEYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:26:24.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Role.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Role.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Role.cs",
+              "RelativeToolTip": "..\\Data\\Role.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:25:59.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAQwGAAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:24:31.601Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddFournisseurDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddFournisseurDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddFournisseurDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddFournisseurDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddFournisseurDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:51:57.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RoleService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\RoleService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\RoleService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\RoleService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\RoleService.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wCoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:23:11.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\UserRole.cs",
+              "RelativeDocumentMoniker": "..\\Data\\UserRole.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\UserRole.cs",
+              "RelativeToolTip": "..\\Data\\UserRole.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:12:22.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddMouvementDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddMouvementDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddMouvementDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddMouvementDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddMouvementDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:31:42.452Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\RoleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\RoleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\RoleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\RoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:31:19.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\ArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\ArticleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\ArticleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\ArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:17:38.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\ArticleService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\ArticleService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\ArticleService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\ArticleService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:09:07.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\RoleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\RoleRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\RoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:19:14.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\ArticleRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\ArticleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\ArticleRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\ArticleRepository.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:04:38.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAE4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T08:38:43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\ArticleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ArticleController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\ArticleController.cs",
+              "RelativeToolTip": "Controllers\\ArticleController.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:12:28.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\IRoleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\IRoleRepository.cs",
+              "RelativeToolTip": "..\\Data\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-26T13:17:49.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MouvementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\MouvementRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\MouvementRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\MouvementRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\MouvementRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:12:40.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UpdateFournisseurDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateFournisseurDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateFournisseurDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateFournisseurDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateFournisseurDto.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:52:21.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FournisseurController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\FournisseurController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FournisseurController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\FournisseurController.cs",
+              "RelativeToolTip": "Controllers\\FournisseurController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:45:14.477Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "IArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\IArticleRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\IArticleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\IArticleRepository.cs",
+              "RelativeToolTip": "..\\Data\\IArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:02:53.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "FournisseurService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\FournisseurService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\FournisseurService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\FournisseurService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\FournisseurService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAuwCoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:41:07.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Article.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Article.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Article.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Article.cs",
+              "RelativeToolTip": "..\\Data\\Article.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAswA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T09:40:57.508Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Fournisseur.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Fournisseur.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Fournisseur.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Fournisseur.cs",
+              "RelativeToolTip": "..\\Data\\Fournisseur.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBYAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:03:31.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FournisseurDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\FournisseurDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\FournisseurDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\FournisseurDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\FournisseurDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:51:26.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FournisseurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\FournisseurRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\FournisseurRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\FournisseurRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\FournisseurRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:38:12.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IFournisseurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\IFournisseurRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\IFournisseurRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\IFournisseurRepository.cs",
+              "RelativeToolTip": "..\\Data\\IFournisseurRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:36:39.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\CustomerService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\CustomerService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\CustomerService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:41:50.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UpdateArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateArticleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateArticleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:19:06.623Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "FamilleArticleController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\FamilleArticleController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FamilleArticleController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\FamilleArticleController.cs",
+              "RelativeToolTip": "Controllers\\FamilleArticleController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAjwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:44:13.16Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\CustomerRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\CustomerRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:37:00.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\ICustomerRepository.cs",
+              "RelativeToolTip": "..\\Data\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:38:29.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UpdateFamilleFournisseurDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateFamilleFournisseurDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateFamilleFournisseurDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateFamilleFournisseurDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateFamilleFournisseurDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:21:58.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "FamilleFournisseurController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\FamilleFournisseurController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FamilleFournisseurController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\FamilleFournisseurController.cs",
+              "RelativeToolTip": "Controllers\\FamilleFournisseurController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwEEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:09:54.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "FamilleFournisseur.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\FamilleFournisseur.cs",
+              "RelativeDocumentMoniker": "..\\Data\\FamilleFournisseur.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\FamilleFournisseur.cs",
+              "RelativeToolTip": "..\\Data\\FamilleFournisseur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:03:40.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "FamilleFournisseurDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\FamilleFournisseurDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\FamilleFournisseurDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\FamilleFournisseurDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\FamilleFournisseurDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:20:58.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "AddFamilleFournisseurDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddFamilleFournisseurDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddFamilleFournisseurDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddFamilleFournisseurDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddFamilleFournisseurDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:21:27.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FamilleFournisseurService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\FamilleFournisseurService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\FamilleFournisseurService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\FamilleFournisseurService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\FamilleFournisseurService.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwCoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:04:55.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "FamilleFournisseurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\FamilleFournisseurRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\FamilleFournisseurRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\FamilleFournisseurRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\FamilleFournisseurRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA1wAkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:02:24.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IFamilleFournisseurRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\IFamilleFournisseurRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\IFamilleFournisseurRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\IFamilleFournisseurRepository.cs",
+              "RelativeToolTip": "..\\Data\\IFamilleFournisseurRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T11:00:16.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FamilleArticleService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\FamilleArticleService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\FamilleArticleService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\FamilleArticleService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\FamilleArticleService.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAC0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:40:33.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AddFamilleArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddFamilleArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddFamilleArticleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddFamilleArticleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddFamilleArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:51:19.536Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FamilleArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\FamilleArticleRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\FamilleArticleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\FamilleArticleRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\FamilleArticleRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:36:55.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FamilleArticle.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\FamilleArticle.cs",
+              "RelativeDocumentMoniker": "..\\Data\\FamilleArticle.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\FamilleArticle.cs",
+              "RelativeToolTip": "..\\Data\\FamilleArticle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T09:58:42.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "IFamilleArticleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\IFamilleArticleRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\IFamilleArticleRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\IFamilleArticleRepository.cs",
+              "RelativeToolTip": "..\\Data\\IFamilleArticleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:35:21.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IMouvementRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\IMouvementRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\IMouvementRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\IMouvementRepository.cs",
+              "RelativeToolTip": "..\\Data\\IMouvementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:10:25.335Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "FamilleArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\FamilleArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\FamilleArticleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\FamilleArticleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\FamilleArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:50:50.435Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "UpdateFamilleArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateFamilleArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateFamilleArticleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateFamilleArticleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateFamilleArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:51:56.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\DatabaseContext\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "..\\Data\\DatabaseContext\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\DatabaseContext\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "..\\Data\\DatabaseContext\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:58:21.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:35:18.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AddArticleDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddArticleDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddArticleDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddArticleDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddArticleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T10:18:31.267Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MouvementDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\MouvementDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\MouvementDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\MouvementDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\MouvementDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:29:47.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UserDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UserDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UserDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:25:23.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateUserDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:32:43.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MouvementController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\MouvementController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MouvementController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\MouvementController.cs",
+              "RelativeToolTip": "Controllers\\MouvementController.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:22:52.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:56:43.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "AddUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddUserDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddUserDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddUserDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:58:39.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Mouvement.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Mouvement.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Mouvement.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Mouvement.cs",
+              "RelativeToolTip": "..\\Data\\Mouvement.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA+wBUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T09:41:15.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\UserService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\UserService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\UserService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\UserService.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:36:01.093Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\UserRepository.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\UserRepository.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:36:49.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "MouvementService.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Application\\MouvementService.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Application\\MouvementService.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Application\\MouvementService.cs",
+              "RelativeToolTip": "..\\TestStage.Application\\MouvementService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:16:47.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "UpdateMouvementDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateMouvementDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateMouvementDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateMouvementDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateMouvementDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:32:31.986Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "UpdateCustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\UpdateCustomerDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\UpdateCustomerDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\UpdateCustomerDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\UpdateCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:32:48.542Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AddCustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\AddCustomerDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\AddCustomerDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\AddCustomerDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\AddCustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:31:51.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\CustomerDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\CustomerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:25:27.734Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\User.cs",
+              "RelativeDocumentMoniker": "..\\Data\\User.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\User.cs",
+              "RelativeToolTip": "..\\Data\\User.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBcAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:26:20.213Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:35:14.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "ResetPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\ResetPasswordDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\ResetPasswordDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\ResetPasswordDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\ResetPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:49:15.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\LoginDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\LoginDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:47:50.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "20250624222016_m23.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624222016_m23.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624222016_m23.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624222016_m23.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624222016_m23.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T22:20:16.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "ForgotPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Dtos\\ForgotPasswordDto.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Dtos\\ForgotPasswordDto.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Dtos\\ForgotPasswordDto.cs",
+              "RelativeToolTip": "..\\Data\\Dtos\\ForgotPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T14:48:27.831Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "20250624220544_m22.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624220544_m22.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624220544_m22.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624220544_m22.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624220544_m22.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T22:05:44.193Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\DatabaseContext\\DbContext.cs",
+              "RelativeDocumentMoniker": "..\\Data\\DatabaseContext\\DbContext.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\DatabaseContext\\DbContext.cs",
+              "RelativeToolTip": "..\\Data\\DatabaseContext\\DbContext.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAuwAcAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:15:52.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "DbContext.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\DbContext.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\DbContext.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\DbContext.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\DbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:22:37.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "Audit.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Audit.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Audit.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Audit.cs",
+              "RelativeToolTip": "..\\Data\\Audit.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwBgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T08:47:45.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "..\\Data\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\IUserRepository.cs",
+              "RelativeToolTip": "..\\Data\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:34:03.579Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Customer.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Customer.cs",
+              "RelativeToolTip": "..\\Data\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:12:33.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\user\\TestStage\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-06-24T13:04:05.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "20250624155747_m22.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624155747_m22.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624155747_m22.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624155747_m22.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624155747_m22.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T15:57:47.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "20250624153834_m22.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624153834_m22.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624153834_m22.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624153834_m22.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624153834_m22.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T15:38:34.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage\\Test.cs",
+              "RelativeDocumentMoniker": "Test.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage\\Test.cs",
+              "RelativeToolTip": "Test.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAkwC0AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:55:44.279Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "20250624152811_m22.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624152811_m22.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624152811_m22.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624152811_m22.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624152811_m22.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T15:28:11.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Item.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Item.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Item.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Item.cs",
+              "RelativeToolTip": "..\\Data\\Item.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:15:01.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "20250624133210_m22.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Migrations\\20250624133210_m22.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Migrations\\20250624133210_m22.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Migrations\\20250624133210_m22.cs",
+              "RelativeToolTip": "..\\Data\\Migrations\\20250624133210_m22.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:32:10.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "20250624132854_m22.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Migrations\\20250624132854_m22.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Migrations\\20250624132854_m22.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Migrations\\20250624132854_m22.cs",
+              "RelativeToolTip": "..\\Data\\Migrations\\20250624132854_m22.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T13:28:54.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "20250624125950_m22.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Migrations\\20250624125950_m22.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Migrations\\20250624125950_m22.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Migrations\\20250624125950_m22.cs",
+              "RelativeToolTip": "..\\Data\\Migrations\\20250624125950_m22.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:59:50.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "20250624120105_m21.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Migrations\\20250624120105_m21.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Migrations\\20250624120105_m21.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Migrations\\20250624120105_m21.cs",
+              "RelativeToolTip": "..\\Data\\Migrations\\20250624120105_m21.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:01:05.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "20250624120002_m20.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Migrations\\20250624120002_m20.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Migrations\\20250624120002_m20.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Migrations\\20250624120002_m20.cs",
+              "RelativeToolTip": "..\\Data\\Migrations\\20250624120002_m20.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T12:00:02.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "20250624115910_m20.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Migrations\\20250624115910_m20.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Migrations\\20250624115910_m20.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Migrations\\20250624115910_m20.cs",
+              "RelativeToolTip": "..\\Data\\Migrations\\20250624115910_m20.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:59:10.48Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "DesignTimeDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\DesignTimeDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:57:30.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\Order.cs",
+              "RelativeDocumentMoniker": "..\\Data\\Order.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\Order.cs",
+              "RelativeToolTip": "..\\Data\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:12:36.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "20250624114303_m20.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624114303_m20.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624114303_m20.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624114303_m20.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624114303_m20.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:43:03.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "20250624114102_m199.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624114102_m199.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624114102_m199.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624114102_m199.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624114102_m199.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:41:02.678Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Data\\OrderItem.cs",
+              "RelativeDocumentMoniker": "..\\Data\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\user\\Data\\OrderItem.cs",
+              "RelativeToolTip": "..\\Data\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:55:08.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "20250624113223_m18.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624113223_m18.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624113223_m18.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624113223_m18.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624113223_m18.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:32:23.954Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "20250624111506_m17.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624111506_m17.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624111506_m17.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624111506_m17.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624111506_m17.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T11:15:07.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "20250624105529_m15.cs",
+              "DocumentMoniker": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624105529_m15.cs",
+              "RelativeDocumentMoniker": "..\\TestStage.Infrastructure\\Migrations\\20250624105529_m15.cs",
+              "ToolTip": "C:\\Users\\user\\TestStage.Infrastructure\\Migrations\\20250624105529_m15.cs",
+              "RelativeToolTip": "..\\TestStage.Infrastructure\\Migrations\\20250624105529_m15.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:55:30.047Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
